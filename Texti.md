@@ -1,0 +1,2 @@
+Ég náði bara að klára 3 ljósaperur,taka og buzzer, Náði ekki að tengja rofa. 
+Laserskurður misshepnaðist dálítið. Í miðjuni á vera lok sem er haldið uppi á brúnnir sem eru inni í kassa. ég gerði teikninguna líka miðað við efnis þykkt væri 3 mm en hún var eithvað meiri, og  gleymdi að setja inn rétt  kerf og joint clearance. ég skar líka hliðarnar á kassanum devideronum sem eru inni í kassa til að fá pláss fyrir veroborðinn    
