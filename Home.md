@@ -1,0 +1,1 @@
+## Skrýrsla fyrir verkefni 4
